@@ -1,0 +1,1 @@
+window.__booted=!1,window.addEventListener("error",function(e){if(!window.__booted){var o=document.getElementById("bootMsg"),t=document.getElementById("bootErr");o&&(o.textContent="这台设备暂时打不开下班漂移王"),t&&(t.style.display="block",t.textContent=(e&&e.message||"未知错误")+"。可以关掉其他页面再试一次。")}});
