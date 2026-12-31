@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>PMKGAME</title>
+<meta name="description" content="PMKGAME 小游戏合集">
+<meta name="theme-color" content="#140c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PMKGAME">
+<link rel="icon" type="image/png" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main id="home">
+  <header>
+    <h1 class="logo" aria-label="PMKGAME"><span>PMK</span><span>GAME</span></h1>
+    <p class="sub" id="sub">小游戏合集</p>
+  </header>
+  <section class="shelf" id="shelf" aria-label="游戏"></section>
+</main>
+<div id="launch" aria-hidden="true"></div>
+<script type="application/json" id="gamesData">[{"id":"xbpy","name":"下班漂移王","icon":"icons/icon-192.png","icon2x":"icons/icon-512.png","url":"games/xbpy/","color":"#140c24","desc":"躲开加班老板，一路漂移下班"}]</script>
+<script src="portal.js" defer></script>
+</body>
+</html>
